@@ -13,7 +13,7 @@
     "time": 659,
     "timeDay": 512,
     "timeWeek": 824,
-    "timeMonth": 725,
+    "timeMonth": 726,
     "timeYear": 667,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -38,7 +38,7 @@
     "time": 644,
     "timeDay": 467,
     "timeWeek": 1098,
-    "timeMonth": 736,
+    "timeMonth": 737,
     "timeYear": 661,
     "dailyMinutesDown": {
       "2026-06-06": 65,
@@ -61,7 +61,7 @@
     "time": 653,
     "timeDay": 517,
     "timeWeek": 1048,
-    "timeMonth": 710,
+    "timeMonth": 711,
     "timeYear": 669,
     "dailyMinutesDown": {
       "2026-06-06": 64,
@@ -84,7 +84,7 @@
     "time": 643,
     "timeDay": 551,
     "timeWeek": 838,
-    "timeMonth": 688,
+    "timeMonth": 684,
     "timeYear": 649,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -108,7 +108,7 @@
     "time": 649,
     "timeDay": 499,
     "timeWeek": 816,
-    "timeMonth": 686,
+    "timeMonth": 687,
     "timeYear": 648,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -131,7 +131,7 @@
     "time": 652,
     "timeDay": 475,
     "timeWeek": 1072,
-    "timeMonth": 713,
+    "timeMonth": 714,
     "timeYear": 665,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -154,7 +154,7 @@
     "time": 643,
     "timeDay": 481,
     "timeWeek": 668,
-    "timeMonth": 627,
+    "timeMonth": 624,
     "timeYear": 642,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -177,7 +177,7 @@
     "time": 627,
     "timeDay": 476,
     "timeWeek": 515,
-    "timeMonth": 592,
+    "timeMonth": 588,
     "timeYear": 625,
     "dailyMinutesDown": {
       "2026-06-06": 62,
@@ -191,7 +191,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/glen-meadows.net.ico",
     "slug": "glen-meadows",
     "status": "up",
-    "uptime": "99.85%",
+    "uptime": "99.86%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -199,7 +199,7 @@
     "time": 626,
     "timeDay": 501,
     "timeWeek": 499,
-    "timeMonth": 585,
+    "timeMonth": 584,
     "timeYear": 624,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -222,7 +222,7 @@
     "time": 632,
     "timeDay": 526,
     "timeWeek": 481,
-    "timeMonth": 600,
+    "timeMonth": 597,
     "timeYear": 638,
     "dailyMinutesDown": {
       "2026-06-06": 61,
@@ -244,7 +244,7 @@
     "time": 651,
     "timeDay": 809,
     "timeWeek": 558,
-    "timeMonth": 617,
+    "timeMonth": 615,
     "timeYear": 658,
     "dailyMinutesDown": {
       "2026-06-06": 61,
@@ -266,7 +266,7 @@
     "time": 644,
     "timeDay": 1816,
     "timeWeek": 697,
-    "timeMonth": 711,
+    "timeMonth": 710,
     "timeYear": 650,
     "dailyMinutesDown": {
       "2026-03-30": 113,
@@ -289,7 +289,7 @@
     "time": 640,
     "timeDay": 736,
     "timeWeek": 551,
-    "timeMonth": 644,
+    "timeMonth": 641,
     "timeYear": 646,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -312,7 +312,7 @@
     "time": 621,
     "timeDay": 713,
     "timeWeek": 510,
-    "timeMonth": 620,
+    "timeMonth": 617,
     "timeYear": 613,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -335,7 +335,7 @@
     "time": 620,
     "timeDay": 718,
     "timeWeek": 527,
-    "timeMonth": 639,
+    "timeMonth": 637,
     "timeYear": 615,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -358,7 +358,7 @@
     "time": 633,
     "timeDay": 715,
     "timeWeek": 522,
-    "timeMonth": 606,
+    "timeMonth": 604,
     "timeYear": 630,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -381,7 +381,7 @@
     "time": 636,
     "timeDay": 945,
     "timeWeek": 581,
-    "timeMonth": 616,
+    "timeMonth": 613,
     "timeYear": 636,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -404,7 +404,7 @@
     "time": 648,
     "timeDay": 688,
     "timeWeek": 504,
-    "timeMonth": 617,
+    "timeMonth": 614,
     "timeYear": 657,
     "dailyMinutesDown": {
       "2026-02-13": 47,
@@ -427,7 +427,7 @@
     "time": 656,
     "timeDay": 743,
     "timeWeek": 548,
-    "timeMonth": 609,
+    "timeMonth": 607,
     "timeYear": 668,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -450,7 +450,7 @@
     "time": 648,
     "timeDay": 694,
     "timeWeek": 529,
-    "timeMonth": 600,
+    "timeMonth": 597,
     "timeYear": 652,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -464,16 +464,16 @@
     "url": "https://admirals-pointe.net",
     "icon": "https://icons.duckduckgo.com/ip3/admirals-pointe.net.ico",
     "slug": "admirals-pointe",
-    "status": "up",
-    "uptime": "99.10%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.99%",
-    "time": 440,
+    "status": "down",
+    "uptime": "99.09%",
+    "uptimeDay": "88.85%",
+    "uptimeWeek": "98.41%",
+    "uptimeMonth": "99.63%",
+    "uptimeYear": "98.96%",
+    "time": 441,
     "timeDay": 294,
     "timeWeek": 293,
-    "timeMonth": 374,
+    "timeMonth": 372,
     "timeYear": 443,
     "dailyMinutesDown": {
       "2026-01-06": 131,
@@ -531,7 +531,8 @@
       "2026-08-19": 194,
       "2026-08-22": 194,
       "2026-08-23": 194,
-      "2026-08-25": 194
+      "2026-08-25": 194,
+      "2027-01-01": 161
     }
   },
   {
@@ -539,16 +540,16 @@
     "url": "https://batavia-care.net",
     "icon": "https://icons.duckduckgo.com/ip3/batavia-care.net.ico",
     "slug": "batavia-care",
-    "status": "up",
+    "status": "down",
     "uptime": "98.65%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.38%",
+    "uptimeDay": "89.18%",
+    "uptimeWeek": "98.45%",
+    "uptimeMonth": "99.64%",
+    "uptimeYear": "98.35%",
     "time": 437,
     "timeDay": 308,
     "timeWeek": 305,
-    "timeMonth": 377,
+    "timeMonth": 374,
     "timeYear": 428,
     "dailyMinutesDown": {
       "2026-01-05": 610,
@@ -608,7 +609,8 @@
       "2026-08-19": 190,
       "2026-08-22": 189,
       "2026-08-23": 189,
-      "2026-08-25": 190
+      "2026-08-25": 190,
+      "2027-01-01": 156
     }
   },
   {
@@ -616,16 +618,16 @@
     "url": "https://brunswick-pointe.net",
     "icon": "https://icons.duckduckgo.com/ip3/brunswick-pointe.net.ico",
     "slug": "brunswick-pointe",
-    "status": "up",
+    "status": "down",
     "uptime": "99.12%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.04%",
+    "uptimeDay": "89.43%",
+    "uptimeWeek": "98.49%",
+    "uptimeMonth": "99.65%",
+    "uptimeYear": "99.02%",
     "time": 449,
     "timeDay": 281,
     "timeWeek": 307,
-    "timeMonth": 391,
+    "timeMonth": 389,
     "timeYear": 446,
     "dailyMinutesDown": {
       "2026-01-06": 76,
@@ -683,7 +685,8 @@
       "2026-08-19": 185,
       "2026-08-22": 184,
       "2026-08-23": 184,
-      "2026-08-25": 185
+      "2026-08-25": 185,
+      "2027-01-01": 152
     }
   },
   {
@@ -700,7 +703,7 @@
     "time": 639,
     "timeDay": 650,
     "timeWeek": 510,
-    "timeMonth": 615,
+    "timeMonth": 614,
     "timeYear": 649,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -723,7 +726,7 @@
     "time": 650,
     "timeDay": 654,
     "timeWeek": 558,
-    "timeMonth": 605,
+    "timeMonth": 602,
     "timeYear": 655,
     "dailyMinutesDown": {
       "2026-06-06": 55,
@@ -737,7 +740,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/goldenyears-care.net.ico",
     "slug": "goldenyears-care",
     "status": "up",
-    "uptime": "99.89%",
+    "uptime": "99.90%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -745,7 +748,7 @@
     "time": 636,
     "timeDay": 705,
     "timeWeek": 553,
-    "timeMonth": 634,
+    "timeMonth": 632,
     "timeYear": 643,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -768,7 +771,7 @@
     "time": 646,
     "timeDay": 683,
     "timeWeek": 527,
-    "timeMonth": 624,
+    "timeMonth": 623,
     "timeYear": 654,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -791,7 +794,7 @@
     "time": 630,
     "timeDay": 704,
     "timeWeek": 543,
-    "timeMonth": 646,
+    "timeMonth": 640,
     "timeYear": 640,
     "dailyMinutesDown": {
       "2026-03-13": 115,
@@ -815,7 +818,7 @@
     "time": 626,
     "timeDay": 724,
     "timeWeek": 510,
-    "timeMonth": 599,
+    "timeMonth": 596,
     "timeYear": 629,
     "dailyMinutesDown": {
       "2026-06-06": 53,
@@ -837,7 +840,7 @@
     "time": 634,
     "timeDay": 656,
     "timeWeek": 509,
-    "timeMonth": 610,
+    "timeMonth": 606,
     "timeYear": 644,
     "dailyMinutesDown": {
       "2026-06-06": 53,
@@ -850,16 +853,16 @@
     "url": "https://canterbury-villa.net",
     "icon": "https://icons.duckduckgo.com/ip3/canterbury-villa.net.ico",
     "slug": "canterbury-villa",
-    "status": "up",
-    "uptime": "99.16%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.06%",
+    "status": "down",
+    "uptime": "99.14%",
+    "uptimeDay": "89.75%",
+    "uptimeWeek": "98.54%",
+    "uptimeMonth": "99.66%",
+    "uptimeYear": "99.03%",
     "time": 438,
     "timeDay": 283,
     "timeWeek": 263,
-    "timeMonth": 336,
+    "timeMonth": 333,
     "timeYear": 442,
     "dailyMinutesDown": {
       "2026-01-06": 74,
@@ -917,7 +920,8 @@
       "2026-08-19": 180,
       "2026-08-22": 180,
       "2026-08-23": 180,
-      "2026-08-25": 180
+      "2026-08-25": 180,
+      "2027-01-01": 148
     }
   },
   {
@@ -925,16 +929,16 @@
     "url": "https://carington-park.net",
     "icon": "https://icons.duckduckgo.com/ip3/carington-park.net.ico",
     "slug": "carington-park",
-    "status": "up",
-    "uptime": "99.18%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.09%",
+    "status": "down",
+    "uptime": "99.16%",
+    "uptimeDay": "89.97%",
+    "uptimeWeek": "98.57%",
+    "uptimeMonth": "99.67%",
+    "uptimeYear": "99.06%",
     "time": 370,
     "timeDay": 241,
     "timeWeek": 247,
-    "timeMonth": 330,
+    "timeMonth": 327,
     "timeYear": 367,
     "dailyMinutesDown": {
       "2026-01-06": 74,
@@ -990,7 +994,8 @@
       "2026-08-19": 175,
       "2026-08-22": 175,
       "2026-08-23": 175,
-      "2026-08-25": 175
+      "2026-08-25": 175,
+      "2027-01-01": 144
     }
   },
   {
@@ -998,17 +1003,17 @@
     "url": "https://champion-creek.net",
     "icon": "https://icons.duckduckgo.com/ip3/champion-creek.net.ico",
     "slug": "champion-creek",
-    "status": "down",
-    "uptime": "94.31%",
-    "uptimeDay": "31.27%",
-    "uptimeWeek": "19.56%",
-    "uptimeMonth": "18.53%",
-    "uptimeYear": "91.98%",
+    "status": "up",
+    "uptime": "94.20%",
+    "uptimeDay": "10.03%",
+    "uptimeWeek": "21.00%",
+    "uptimeMonth": "16.91%",
+    "uptimeYear": "91.81%",
     "time": 634,
-    "timeDay": 822,
-    "timeWeek": 708,
-    "timeMonth": 2090,
-    "timeYear": 649,
+    "timeDay": 301,
+    "timeWeek": 640,
+    "timeMonth": 2072,
+    "timeYear": 648,
     "dailyMinutesDown": {
       "2026-01-16": 25,
       "2026-01-17": 21,
@@ -1102,7 +1107,7 @@
       "2026-12-30": 991,
       "2026-12-29": 1378,
       "2026-12-31": 990,
-      "2027-01-01": 327
+      "2027-01-01": 1192
     }
   },
   {
@@ -1110,16 +1115,16 @@
     "url": "https://claymont-health.net",
     "icon": "https://icons.duckduckgo.com/ip3/claymont-health.net.ico",
     "slug": "claymont-health",
-    "status": "up",
-    "uptime": "99.09%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.96%",
+    "status": "down",
+    "uptime": "99.08%",
+    "uptimeDay": "90.31%",
+    "uptimeWeek": "98.62%",
+    "uptimeMonth": "99.68%",
+    "uptimeYear": "98.93%",
     "time": 420,
     "timeDay": 288,
     "timeWeek": 294,
-    "timeMonth": 377,
+    "timeMonth": 375,
     "timeYear": 417,
     "dailyMinutesDown": {
       "2026-01-05": 837,
@@ -1177,7 +1182,8 @@
       "2026-08-19": 165,
       "2026-08-22": 165,
       "2026-08-23": 165,
-      "2026-08-25": 165
+      "2026-08-25": 165,
+      "2027-01-01": 140
     }
   },
   {
@@ -1185,16 +1191,16 @@
     "url": "https://concord-care.net",
     "icon": "https://icons.duckduckgo.com/ip3/concord-care.net.ico",
     "slug": "concord-care",
-    "status": "up",
+    "status": "down",
     "uptime": "99.09%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.98%",
+    "uptimeDay": "90.64%",
+    "uptimeWeek": "98.66%",
+    "uptimeMonth": "99.69%",
+    "uptimeYear": "98.95%",
     "time": 445,
     "timeDay": 298,
     "timeWeek": 304,
-    "timeMonth": 505,
+    "timeMonth": 506,
     "timeYear": 440,
     "dailyMinutesDown": {
       "2026-01-05": 837,
@@ -1253,7 +1259,8 @@
       "2026-08-19": 161,
       "2026-08-22": 160,
       "2026-08-23": 160,
-      "2026-08-25": 161
+      "2026-08-25": 161,
+      "2027-01-01": 135
     }
   },
   {
@@ -1261,16 +1268,16 @@
     "url": "https://concord-ridge.net",
     "icon": "https://icons.duckduckgo.com/ip3/concord-ridge.net.ico",
     "slug": "concord-ridge",
-    "status": "up",
+    "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.17%",
+    "uptimeDay": "90.88%",
+    "uptimeWeek": "98.70%",
+    "uptimeMonth": "99.70%",
+    "uptimeYear": "99.14%",
     "time": 414,
     "timeDay": 219,
     "timeWeek": 258,
-    "timeMonth": 438,
+    "timeMonth": 439,
     "timeYear": 412,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -1327,7 +1334,8 @@
       "2026-08-19": 156,
       "2026-08-22": 155,
       "2026-08-23": 155,
-      "2026-08-25": 156
+      "2026-08-25": 156,
+      "2027-01-01": 131
     }
   },
   {
@@ -1335,16 +1343,16 @@
     "url": "https://crocker-pointe.net",
     "icon": "https://icons.duckduckgo.com/ip3/crocker-pointe.net.ico",
     "slug": "crocker-pointe",
-    "status": "up",
-    "uptime": "99.25%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.20%",
+    "status": "down",
+    "uptime": "99.23%",
+    "uptimeDay": "91.22%",
+    "uptimeWeek": "98.75%",
+    "uptimeMonth": "99.71%",
+    "uptimeYear": "99.17%",
     "time": 440,
     "timeDay": 298,
     "timeWeek": 294,
-    "timeMonth": 364,
+    "timeMonth": 360,
     "timeYear": 438,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -1400,7 +1408,8 @@
       "2026-08-19": 151,
       "2026-08-22": 151,
       "2026-08-23": 151,
-      "2026-08-25": 151
+      "2026-08-25": 151,
+      "2027-01-01": 126
     }
   },
   {
@@ -1408,16 +1417,16 @@
     "url": "https://cumberland-pointe.net",
     "icon": "https://icons.duckduckgo.com/ip3/cumberland-pointe.net.ico",
     "slug": "cumberland-pointe",
-    "status": "up",
-    "uptime": "99.25%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.20%",
+    "status": "down",
+    "uptime": "99.24%",
+    "uptimeDay": "91.47%",
+    "uptimeWeek": "98.78%",
+    "uptimeMonth": "99.72%",
+    "uptimeYear": "99.17%",
     "time": 444,
     "timeDay": 319,
     "timeWeek": 313,
-    "timeMonth": 423,
+    "timeMonth": 421,
     "timeYear": 436,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -1473,7 +1482,8 @@
       "2026-08-19": 146,
       "2026-08-22": 146,
       "2026-08-23": 146,
-      "2026-08-25": 146
+      "2026-08-25": 146,
+      "2027-01-01": 123
     }
   },
   {
@@ -1481,16 +1491,16 @@
     "url": "https://emerald-pointe.net",
     "icon": "https://icons.duckduckgo.com/ip3/emerald-pointe.net.ico",
     "slug": "emerald-pointe",
-    "status": "up",
-    "uptime": "99.26%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.20%",
+    "status": "down",
+    "uptime": "99.24%",
+    "uptimeDay": "91.80%",
+    "uptimeWeek": "98.83%",
+    "uptimeMonth": "99.73%",
+    "uptimeYear": "99.18%",
     "time": 414,
     "timeDay": 317,
     "timeWeek": 544,
-    "timeMonth": 433,
+    "timeMonth": 431,
     "timeYear": 407,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -1547,7 +1557,8 @@
       "2026-08-19": 141,
       "2026-08-22": 141,
       "2026-08-23": 141,
-      "2026-08-25": 141
+      "2026-08-25": 141,
+      "2027-01-01": 118
     }
   },
   {
@@ -1555,16 +1566,16 @@
     "url": "https://florentine-gardens.net",
     "icon": "https://icons.duckduckgo.com/ip3/florentine-gardens.net.ico",
     "slug": "florentine-gardens",
-    "status": "up",
+    "status": "down",
     "uptime": "99.27%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.21%",
+    "uptimeDay": "92.03%",
+    "uptimeWeek": "98.86%",
+    "uptimeMonth": "99.74%",
+    "uptimeYear": "99.19%",
     "time": 450,
     "timeDay": 260,
     "timeWeek": 326,
-    "timeMonth": 507,
+    "timeMonth": 509,
     "timeYear": 446,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -1622,7 +1633,8 @@
       "2026-08-19": 136,
       "2026-08-22": 136,
       "2026-08-23": 136,
-      "2026-08-25": 136
+      "2026-08-25": 136,
+      "2027-01-01": 115
     }
   },
   {
@@ -1630,16 +1642,16 @@
     "url": "https://gardens-fairfax.net",
     "icon": "https://icons.duckduckgo.com/ip3/gardens-fairfax.net.ico",
     "slug": "gardens-fairfax",
-    "status": "up",
-    "uptime": "99.30%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.25%",
+    "status": "down",
+    "uptime": "99.28%",
+    "uptimeDay": "92.37%",
+    "uptimeWeek": "98.91%",
+    "uptimeMonth": "99.75%",
+    "uptimeYear": "99.23%",
     "time": 499,
     "timeDay": 280,
     "timeWeek": 551,
-    "timeMonth": 404,
+    "timeMonth": 403,
     "timeYear": 513,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -1696,7 +1708,8 @@
       "2026-08-19": 132,
       "2026-08-22": 131,
       "2026-08-23": 131,
-      "2026-08-25": 132
+      "2026-08-25": 132,
+      "2027-01-01": 110
     }
   },
   {
@@ -1704,16 +1717,16 @@
     "url": "https://heritageofhudson.net",
     "icon": "https://icons.duckduckgo.com/ip3/heritageofhudson.net.ico",
     "slug": "heritageofhudson",
-    "status": "up",
-    "uptime": "98.60%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.23%",
+    "status": "down",
+    "uptime": "98.59%",
+    "uptimeDay": "92.70%",
+    "uptimeWeek": "98.96%",
+    "uptimeMonth": "99.76%",
+    "uptimeYear": "99.21%",
     "time": 414,
     "timeDay": 312,
     "timeWeek": 294,
-    "timeMonth": 388,
+    "timeMonth": 385,
     "timeYear": 410,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -1771,7 +1784,8 @@
       "2026-08-19": 127,
       "2026-08-22": 126,
       "2026-08-23": 126,
-      "2026-08-25": 127
+      "2026-08-25": 127,
+      "2027-01-01": 105
     }
   },
   {
@@ -1780,15 +1794,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/hickory-care.net.ico",
     "slug": "hickory-care",
     "status": "down",
-    "uptime": "93.95%",
+    "uptime": "93.83%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "9.68%",
-    "uptimeYear": "91.70%",
+    "uptimeMonth": "7.37%",
+    "uptimeYear": "91.51%",
     "time": 451,
     "timeDay": 134,
     "timeWeek": 187,
-    "timeMonth": 272,
+    "timeMonth": 265,
     "timeYear": 444,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -1847,7 +1861,7 @@
       "2026-08-22": 122,
       "2026-08-23": 122,
       "2026-08-25": 122,
-      "2027-01-01": 328,
+      "2027-01-01": 1337,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -1883,16 +1897,16 @@
     "url": "https://hickory-creek.net",
     "icon": "https://icons.duckduckgo.com/ip3/hickory-creek.net.ico",
     "slug": "hickory-creek",
-    "status": "up",
-    "uptime": "99.32%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.26%",
+    "status": "down",
+    "uptime": "99.31%",
+    "uptimeDay": "93.28%",
+    "uptimeWeek": "99.04%",
+    "uptimeMonth": "99.78%",
+    "uptimeYear": "99.24%",
     "time": 565,
     "timeDay": 485,
     "timeWeek": 466,
-    "timeMonth": 535,
+    "timeMonth": 532,
     "timeYear": 556,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -1950,7 +1964,8 @@
       "2026-08-19": 117,
       "2026-08-22": 117,
       "2026-08-23": 117,
-      "2026-08-25": 117
+      "2026-08-25": 117,
+      "2027-01-01": 97
     }
   },
   {
@@ -1958,12 +1973,12 @@
     "url": "https://huntington-woods.net",
     "icon": "https://icons.duckduckgo.com/ip3/huntington-woods.net.ico",
     "slug": "huntington-woods",
-    "status": "up",
-    "uptime": "99.35%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.30%",
+    "status": "down",
+    "uptime": "99.34%",
+    "uptimeDay": "93.53%",
+    "uptimeWeek": "99.08%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.29%",
     "time": 412,
     "timeDay": 292,
     "timeWeek": 309,
@@ -2021,7 +2036,8 @@
       "2026-08-19": 112,
       "2026-08-22": 112,
       "2026-08-23": 112,
-      "2026-08-25": 112
+      "2026-08-25": 112,
+      "2027-01-01": 93
     }
   },
   {
@@ -2029,16 +2045,16 @@
     "url": "https://jefferson-healthcare.net",
     "icon": "https://icons.duckduckgo.com/ip3/jefferson-healthcare.net.ico",
     "slug": "jefferson-healthcare",
-    "status": "up",
-    "uptime": "99.35%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.29%",
-    "time": 445,
+    "status": "down",
+    "uptime": "99.34%",
+    "uptimeDay": "93.87%",
+    "uptimeWeek": "99.12%",
+    "uptimeMonth": "99.80%",
+    "uptimeYear": "99.28%",
+    "time": 446,
     "timeDay": 357,
     "timeWeek": 324,
-    "timeMonth": 403,
+    "timeMonth": 400,
     "timeYear": 437,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -2092,7 +2108,8 @@
       "2026-08-19": 107,
       "2026-08-22": 107,
       "2026-08-23": 107,
-      "2026-08-25": 107
+      "2026-08-25": 107,
+      "2027-01-01": 88
     }
   },
   {
@@ -2100,16 +2117,16 @@
     "url": "https://keystone-pointe.net",
     "icon": "https://icons.duckduckgo.com/ip3/keystone-pointe.net.ico",
     "slug": "keystone-pointe",
-    "status": "up",
-    "uptime": "99.38%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.32%",
+    "status": "down",
+    "uptime": "99.37%",
+    "uptimeDay": "94.10%",
+    "uptimeWeek": "99.16%",
+    "uptimeMonth": "99.81%",
+    "uptimeYear": "99.31%",
     "time": 392,
     "timeDay": 310,
     "timeWeek": 300,
-    "timeMonth": 366,
+    "timeMonth": 362,
     "timeYear": 381,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -2162,7 +2179,8 @@
       "2026-08-19": 103,
       "2026-08-22": 102,
       "2026-08-23": 102,
-      "2026-08-25": 103
+      "2026-08-25": 103,
+      "2027-01-01": 85
     }
   },
   {
@@ -2170,16 +2188,16 @@
     "url": "https://lafayette-care.net",
     "icon": "https://icons.duckduckgo.com/ip3/lafayette-care.net.ico",
     "slug": "lafayette-care",
-    "status": "up",
-    "uptime": "99.39%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.33%",
+    "status": "down",
+    "uptime": "99.38%",
+    "uptimeDay": "94.44%",
+    "uptimeWeek": "99.21%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "99.32%",
     "time": 440,
     "timeDay": 302,
     "timeWeek": 330,
-    "timeMonth": 413,
+    "timeMonth": 411,
     "timeYear": 429,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -2232,7 +2250,8 @@
       "2026-08-19": 98,
       "2026-08-22": 97,
       "2026-08-23": 97,
-      "2026-08-25": 98
+      "2026-08-25": 98,
+      "2027-01-01": 80
     }
   },
   {
@@ -2240,16 +2259,16 @@
     "url": "https://mentor-ridge.net",
     "icon": "https://icons.duckduckgo.com/ip3/mentor-ridge.net.ico",
     "slug": "mentor-ridge",
-    "status": "up",
-    "uptime": "99.39%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.34%",
-    "time": 442,
+    "status": "down",
+    "uptime": "99.38%",
+    "uptimeDay": "94.77%",
+    "uptimeWeek": "99.25%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "99.32%",
+    "time": 443,
     "timeDay": 344,
     "timeWeek": 327,
-    "timeMonth": 406,
+    "timeMonth": 402,
     "timeYear": 436,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -2302,7 +2321,8 @@
       "2026-08-19": 93,
       "2026-08-22": 93,
       "2026-08-23": 93,
-      "2026-08-25": 93
+      "2026-08-25": 93,
+      "2027-01-01": 75
     }
   },
   {
@@ -2310,16 +2330,16 @@
     "url": "https://millcreek-care.net",
     "icon": "https://icons.duckduckgo.com/ip3/millcreek-care.net.ico",
     "slug": "millcreek-care",
-    "status": "up",
-    "uptime": "99.40%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.35%",
+    "status": "down",
+    "uptime": "99.39%",
+    "uptimeDay": "95.02%",
+    "uptimeWeek": "99.29%",
+    "uptimeMonth": "99.84%",
+    "uptimeYear": "99.33%",
     "time": 460,
     "timeDay": 378,
     "timeWeek": 343,
-    "timeMonth": 476,
+    "timeMonth": 475,
     "timeYear": 457,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -2372,7 +2392,8 @@
       "2026-08-19": 88,
       "2026-08-22": 88,
       "2026-08-23": 88,
-      "2026-08-25": 88
+      "2026-08-25": 88,
+      "2027-01-01": 72
     }
   },
   {
@@ -2380,12 +2401,12 @@
     "url": "https://huntington-court.net",
     "icon": "https://icons.duckduckgo.com/ip3/huntington-court.net.ico",
     "slug": "huntington-court",
-    "status": "up",
+    "status": "down",
     "uptime": "99.43%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.38%",
+    "uptimeDay": "95.36%",
+    "uptimeWeek": "99.34%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "99.37%",
     "time": 433,
     "timeDay": 325,
     "timeWeek": 318,
@@ -2440,7 +2461,8 @@
       "2026-08-19": 83,
       "2026-08-22": 83,
       "2026-08-23": 83,
-      "2026-08-25": 83
+      "2026-08-25": 83,
+      "2027-01-01": 67
     }
   },
   {
@@ -2448,16 +2470,16 @@
     "url": "https://oak-pointe.net",
     "icon": "https://icons.duckduckgo.com/ip3/oak-pointe.net.ico",
     "slug": "oak-pointe",
-    "status": "up",
-    "uptime": "99.45%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.40%",
+    "status": "down",
+    "uptime": "99.44%",
+    "uptimeDay": "95.61%",
+    "uptimeWeek": "99.37%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.38%",
     "time": 391,
     "timeDay": 264,
     "timeWeek": 258,
-    "timeMonth": 398,
+    "timeMonth": 397,
     "timeYear": 378,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -2508,7 +2530,8 @@
       "2026-08-19": 78,
       "2026-08-22": 78,
       "2026-08-23": 78,
-      "2026-08-25": 78
+      "2026-08-25": 78,
+      "2027-01-01": 63
     }
   },
   {
@@ -2516,16 +2539,16 @@
     "url": "https://park-health.net",
     "icon": "https://icons.duckduckgo.com/ip3/park-health.net.ico",
     "slug": "park-health",
-    "status": "up",
-    "uptime": "99.47%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.41%",
-    "time": 492,
+    "status": "down",
+    "uptime": "99.46%",
+    "uptimeDay": "95.94%",
+    "uptimeWeek": "99.42%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.40%",
+    "time": 491,
     "timeDay": 345,
     "timeWeek": 374,
-    "timeMonth": 453,
+    "timeMonth": 451,
     "timeYear": 483,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -2577,7 +2600,8 @@
       "2026-08-19": 74,
       "2026-08-22": 73,
       "2026-08-23": 73,
-      "2026-08-25": 74
+      "2026-08-25": 74,
+      "2027-01-01": 58
     }
   },
   {
@@ -2585,16 +2609,16 @@
     "url": "https://pinegrove-care.net",
     "icon": "https://icons.duckduckgo.com/ip3/pinegrove-care.net.ico",
     "slug": "pinegrove-care",
-    "status": "up",
+    "status": "down",
     "uptime": "99.46%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.40%",
+    "uptimeDay": "96.17%",
+    "uptimeWeek": "99.45%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.39%",
     "time": 374,
     "timeDay": 208,
     "timeWeek": 250,
-    "timeMonth": 325,
+    "timeMonth": 323,
     "timeYear": 365,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -2645,7 +2669,8 @@
       "2026-08-19": 69,
       "2026-08-22": 68,
       "2026-08-23": 68,
-      "2026-08-25": 69
+      "2026-08-25": 69,
+      "2027-01-01": 55
     }
   },
   {
@@ -2653,16 +2678,16 @@
     "url": "https://riverview-pointe.net",
     "icon": "https://icons.duckduckgo.com/ip3/riverview-pointe.net.ico",
     "slug": "riverview-pointe",
-    "status": "up",
-    "uptime": "99.49%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.43%",
-    "time": 449,
+    "status": "down",
+    "uptime": "99.48%",
+    "uptimeDay": "96.51%",
+    "uptimeWeek": "99.50%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "99.42%",
+    "time": 450,
     "timeDay": 324,
     "timeWeek": 313,
-    "timeMonth": 400,
+    "timeMonth": 397,
     "timeYear": 439,
     "dailyMinutesDown": {
       "2026-01-05": 30,
@@ -2712,7 +2737,8 @@
       "2026-08-19": 64,
       "2026-08-22": 63,
       "2026-08-23": 64,
-      "2026-08-25": 64
+      "2026-08-25": 64,
+      "2027-01-01": 50
     }
   },
   {
@@ -2720,16 +2746,16 @@
     "url": "https://rockland-ridge.net",
     "icon": "https://icons.duckduckgo.com/ip3/rockland-ridge.net.ico",
     "slug": "rockland-ridge",
-    "status": "up",
-    "uptime": "99.47%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.40%",
+    "status": "down",
+    "uptime": "99.46%",
+    "uptimeDay": "96.84%",
+    "uptimeWeek": "99.55%",
+    "uptimeMonth": "99.90%",
+    "uptimeYear": "99.39%",
     "time": 632,
     "timeDay": 444,
     "timeWeek": 472,
-    "timeMonth": 602,
+    "timeMonth": 600,
     "timeYear": 632,
     "dailyMinutesDown": {
       "2026-01-05": 424,
@@ -2778,7 +2804,8 @@
       "2026-08-19": 59,
       "2026-08-22": 59,
       "2026-08-23": 59,
-      "2026-08-25": 59
+      "2026-08-25": 59,
+      "2027-01-01": 45
     }
   },
   {
@@ -2786,16 +2813,16 @@
     "url": "https://salem-woods.net",
     "icon": "https://icons.duckduckgo.com/ip3/salem-woods.net.ico",
     "slug": "salem-woods",
-    "status": "up",
+    "status": "down",
     "uptime": "99.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.47%",
+    "uptimeDay": "97.09%",
+    "uptimeWeek": "99.58%",
+    "uptimeMonth": "99.90%",
+    "uptimeYear": "99.46%",
     "time": 416,
     "timeDay": 454,
     "timeWeek": 331,
-    "timeMonth": 389,
+    "timeMonth": 386,
     "timeYear": 408,
     "dailyMinutesDown": {
       "2026-01-05": 31,
@@ -2843,7 +2870,8 @@
       "2026-08-19": 54,
       "2026-08-22": 54,
       "2026-08-23": 54,
-      "2026-08-25": 54
+      "2026-08-25": 54,
+      "2027-01-01": 42
     }
   },
   {
@@ -2851,16 +2879,16 @@
     "url": "https://saybrook-landing.net",
     "icon": "https://icons.duckduckgo.com/ip3/saybrook-landing.net.ico",
     "slug": "saybrook-landing",
-    "status": "up",
-    "uptime": "99.42%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.32%",
+    "status": "down",
+    "uptime": "99.41%",
+    "uptimeDay": "97.43%",
+    "uptimeWeek": "99.63%",
+    "uptimeMonth": "99.92%",
+    "uptimeYear": "99.31%",
     "time": 464,
     "timeDay": 333,
     "timeWeek": 352,
-    "timeMonth": 425,
+    "timeMonth": 422,
     "timeYear": 460,
     "dailyMinutesDown": {
       "2026-01-05": 838,
@@ -2909,7 +2937,8 @@
       "2026-08-19": 49,
       "2026-08-22": 49,
       "2026-08-23": 49,
-      "2026-08-25": 49
+      "2026-08-25": 49,
+      "2027-01-01": 37
     }
   },
   {
@@ -2918,15 +2947,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/scenic-pointe.net.ico",
     "slug": "scenic-pointe",
     "status": "down",
-    "uptime": "94.21%",
+    "uptime": "94.08%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "9.67%",
-    "uptimeYear": "91.98%",
+    "uptimeMonth": "7.37%",
+    "uptimeYear": "91.79%",
     "time": 516,
     "timeDay": 176,
     "timeWeek": 193,
-    "timeMonth": 272,
+    "timeMonth": 263,
     "timeYear": 511,
     "dailyMinutesDown": {
       "2026-01-06": 49,
@@ -2973,7 +3002,7 @@
       "2026-08-22": 44,
       "2026-08-23": 44,
       "2026-08-25": 45,
-      "2027-01-01": 329,
+      "2027-01-01": 1338,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -3009,16 +3038,16 @@
     "url": "https://siena-gardens.net",
     "icon": "https://icons.duckduckgo.com/ip3/siena-gardens.net.ico",
     "slug": "siena-gardens",
-    "status": "up",
+    "status": "down",
     "uptime": "99.13%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.91%",
+    "uptimeDay": "98.01%",
+    "uptimeWeek": "99.72%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "98.90%",
     "time": 461,
     "timeDay": 384,
     "timeWeek": 338,
-    "timeMonth": 410,
+    "timeMonth": 407,
     "timeYear": 446,
     "dailyMinutesDown": {
       "2026-01-06": 48,
@@ -3065,7 +3094,8 @@
       "2026-08-19": 40,
       "2026-08-22": 39,
       "2026-08-23": 39,
-      "2026-08-25": 40
+      "2026-08-25": 40,
+      "2027-01-01": 29
     }
   },
   {
@@ -3073,16 +3103,16 @@
     "url": "https://french-creek.net",
     "icon": "https://icons.duckduckgo.com/ip3/french-creek.net.ico",
     "slug": "french-creek",
-    "status": "up",
+    "status": "down",
     "uptime": "99.09%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.25%",
+    "uptimeWeek": "99.75%",
+    "uptimeMonth": "99.94%",
     "uptimeYear": "98.85%",
     "time": 407,
     "timeDay": 295,
     "timeWeek": 302,
-    "timeMonth": 373,
+    "timeMonth": 368,
     "timeYear": 403,
     "dailyMinutesDown": {
       "2026-01-05": 421,
@@ -3129,7 +3159,8 @@
       "2026-08-19": 35,
       "2026-08-22": 34,
       "2026-08-23": 35,
-      "2026-08-25": 35
+      "2026-08-25": 35,
+      "2027-01-01": 25
     }
   },
   {
@@ -3138,15 +3169,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/sycamore-run.net.ico",
     "slug": "sycamore-run",
     "status": "down",
-    "uptime": "94.25%",
+    "uptime": "94.12%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "9.68%",
-    "uptimeYear": "92.01%",
+    "uptimeMonth": "7.37%",
+    "uptimeYear": "91.82%",
     "time": 567,
     "timeDay": 218,
     "timeWeek": 178,
-    "timeMonth": 277,
+    "timeMonth": 268,
     "timeYear": 553,
     "dailyMinutesDown": {
       "2026-01-06": 46,
@@ -3192,7 +3223,7 @@
       "2026-08-22": 30,
       "2026-08-23": 30,
       "2026-08-25": 30,
-      "2027-01-01": 329,
+      "2027-01-01": 1338,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -3228,16 +3259,16 @@
     "url": "https://tamarack-ridge.net",
     "icon": "https://icons.duckduckgo.com/ip3/tamarack-ridge.net.ico",
     "slug": "tamarack-ridge",
-    "status": "up",
-    "uptime": "99.62%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "down",
+    "uptime": "99.61%",
+    "uptimeDay": "98.92%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.57%",
     "time": 408,
     "timeDay": 309,
     "timeWeek": 294,
-    "timeMonth": 369,
+    "timeMonth": 366,
     "timeYear": 406,
     "dailyMinutesDown": {
       "2026-01-06": 45,
@@ -3281,7 +3312,8 @@
       "2026-08-19": 25,
       "2026-08-22": 25,
       "2026-08-23": 25,
-      "2026-08-25": 25
+      "2026-08-25": 25,
+      "2027-01-01": 16
     }
   },
   {
@@ -3298,7 +3330,7 @@
     "time": 495,
     "timeDay": 353,
     "timeWeek": 340,
-    "timeMonth": 549,
+    "timeMonth": 550,
     "timeYear": 475,
     "dailyMinutesDown": {
       "2026-01-06": 44,
@@ -3364,15 +3396,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/timberland-ridge.net.ico",
     "slug": "timberland-ridge",
     "status": "down",
-    "uptime": "94.31%",
+    "uptime": "94.18%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "9.68%",
-    "uptimeYear": "92.08%",
+    "uptimeMonth": "7.37%",
+    "uptimeYear": "91.89%",
     "time": 438,
     "timeDay": 178,
     "timeWeek": 189,
-    "timeMonth": 319,
+    "timeMonth": 315,
     "timeYear": 430,
     "dailyMinutesDown": {
       "2026-01-06": 43,
@@ -3417,7 +3449,7 @@
       "2026-08-22": 15,
       "2026-08-23": 15,
       "2026-08-25": 16,
-      "2027-01-01": 329,
+      "2027-01-01": 1338,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -3453,16 +3485,16 @@
     "url": "https://venetian-gardens.net",
     "icon": "https://icons.duckduckgo.com/ip3/venetian-gardens.net.ico",
     "slug": "venetian-gardens",
-    "status": "up",
-    "uptime": "99.53%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "down",
+    "uptime": "99.52%",
+    "uptimeDay": "99.49%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.44%",
     "time": 418,
     "timeDay": 310,
     "timeWeek": 298,
-    "timeMonth": 367,
+    "timeMonth": 363,
     "timeYear": 414,
     "dailyMinutesDown": {
       "2026-01-05": 838,
@@ -3509,7 +3541,8 @@
       "2026-08-19": 11,
       "2026-08-22": 10,
       "2026-08-23": 10,
-      "2026-08-25": 11
+      "2026-08-25": 11,
+      "2027-01-01": 7
     }
   },
   {
@@ -3517,16 +3550,16 @@
     "url": "https://waterview-pointe.net",
     "icon": "https://icons.duckduckgo.com/ip3/waterview-pointe.net.ico",
     "slug": "waterview-pointe",
-    "status": "up",
+    "status": "down",
     "uptime": "99.56%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.74%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.48%",
-    "time": 574,
+    "time": 573,
     "timeDay": 485,
     "timeWeek": 450,
-    "timeMonth": 525,
+    "timeMonth": 522,
     "timeYear": 570,
     "dailyMinutesDown": {
       "2026-01-05": 838,
@@ -3571,7 +3604,8 @@
       "2026-08-19": 6,
       "2026-08-22": 5,
       "2026-08-23": 6,
-      "2026-08-25": 6
+      "2026-08-25": 6,
+      "2027-01-01": 4
     }
   },
   {
@@ -3588,7 +3622,7 @@
     "time": 524,
     "timeDay": 232,
     "timeWeek": 327,
-    "timeMonth": 419,
+    "timeMonth": 413,
     "timeYear": 495,
     "dailyMinutesDown": {
       "2026-03-29": 25,
